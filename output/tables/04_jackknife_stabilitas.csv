@@ -1,0 +1,8 @@
+"Metrik","Nilai"
+"Jumlah Polis Hold-Out Test (n_test)",268
+"Jumlah Pohon Bootstrap RF (B)",1000
+"Median Jackknife SE (skala log)",0.0555
+"Rata-rata Jackknife SE (skala log)",0.0729
+"Minimum Jackknife SE",0.0479
+"Kuantil 95% Jackknife SE",0.1706
+"Maksimum Jackknife SE",0.2626
