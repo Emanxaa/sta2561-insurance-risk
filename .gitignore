@@ -1,0 +1,28 @@
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+Rplots.pdf
+
+# Quarto / Typst cache & intermediates
+.quarto/
+*_files/
+*.typ
+*.aux
+*.log
+*.out
+
+# Dokumen internal / panduan dosen / arsip zip (tidak dipush ke repo publik)
+Mini Project STA2561.pdf
+proposal_tim.qmd
+proposal_tim.pdf
+laporan_akhir_sta2561.qmd
+/Laporan_Akhir_STA2561.pdf
+/Laporan_Akhir_STA2561.docx
+docs/outline_laporan.md
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
