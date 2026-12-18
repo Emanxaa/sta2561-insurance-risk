@@ -12,7 +12,7 @@ Biaya medis tahunan individu memiliki sebaran miring kanan dan pola non-linear y
 4. Membandingkan kinerja pohon keputusan tunggal, Random Forest 6 fitur, dan Random Forest 5 fitur hasil seleksi pada data uji dengan selang kepercayaan *Bootstrap* 95%.
 5. Mengukur stabilitas prediksi tiap polis menggunakan *Infinitesimal Jackknife* ($B = 1.000$ pohon) serta mensimulasikan cadangan klaim portofolio menggunakan **MCMC Metropolis-Hastings 3 rantai** ($\hat{R}$, ESS) dan **Empirical Residual Bootstrap**.
 
-## Hasil Utama pada Data Uji (268 Polis)
+## Hasil Utama pada Data Uji (267 Polis)
 
 | Model | Jumlah Fitur | Test RMSE (log) | 95% Bootstrap CI | Test MAE (log) | Test $R^2$ | Test RMSE (USD) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
