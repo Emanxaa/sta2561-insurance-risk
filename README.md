@@ -21,7 +21,7 @@ Biaya medis tahunan individu memiliki sebaran miring kanan dan pola non-linear y
 | **Random Forest Tuned & Pruned (Tanpa `sex`)** | **5** | **0,3975** | `[0,3260; 0,4654]` | **0,2259** | **0,8260** | **\$5.022,74** |
 
 - **Konvergensi 3-Chain MCMC**: $\hat{R} = 1,0002$ ($\mu_e$) dan $0,9999$ ($\sigma_e$), ESS $= 1.339$ dan $1.278$, rata-rata *acceptance rate* $37,78\%$.
-- **Simulasi Risiko Portofolio (268 Polis Uji, Klaim Aktual = \$3.782.747)**:
+- **Simulasi Risiko Portofolio (267 Polis Uji, Klaim Aktual = \$3.782.747)**:
   - MCMC Normal: rata-rata \$3.606.846, VaR 95% = \$3.817.170.
   - Empirical Residual Bootstrap: rata-rata **\$3.750.996**, VaR 95% = **\$4.202.946** (selisih +\$385.776 akibat ekor berat residual dengan kurtosis 14,26).
 
