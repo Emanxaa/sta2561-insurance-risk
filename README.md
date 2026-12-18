@@ -1,6 +1,6 @@
-# Pemodelan dan Simulasi Risiko Biaya Asuransi Kesehatan (STA2561)
+# Pemodelan dan Simulasi Risiko Biaya Asuransi Kesehatan
 
-Repositori ini berisi kode program R dan luaran analisis untuk Mini Project Mata Kuliah **Pemrograman Statistika (STA2561)**, Departemen Statistika, IPB University.
+Repositori ini berisi kode program R dan luaran analisis untuk Mini Project Mata Kuliah **Pemrograman Statistika**, Departemen Statistika, IPB University.
 
 ## Ringkasan Proyek
 
@@ -60,7 +60,7 @@ Biaya medis tahunan individu memiliki sebaran miring kanan dan pola non-linear y
 
 ## Cara Menjalankan Proyek
 
-Pastikan R beserta paket `dplyr`, `tidyr`, `ggplot2`, `scales`, `gridExtra`, dan `ranger` telah terpasang (`rpart` dimuat dari pustaka bawaan sistem R agar portabel di Windows). Jalankan perintah berikut dari direktori utama repositori:
+Pastikan R beserta paket `dplyr`, `ggplot2`, `scales`, `gridExtra`, dan `ranger` telah terpasang (`rpart` dimuat dari pustaka bawaan sistem R agar portabel di Windows). Jalankan perintah berikut dari direktori utama repositori:
 
 ```bash
 Rscript R/00_flowchart.R
