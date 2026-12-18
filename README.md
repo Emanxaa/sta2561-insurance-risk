@@ -52,10 +52,8 @@ Biaya medis tahunan individu memiliki sebaran miring kanan dan pola non-linear y
 │   ├── 02_rf_oop.R                   # Kelas S3 rf_risk_model, LOCO OOB, tuning, uji data test
 │   └── 03_jackknife_mcmc.R           # Infinitesimal Jackknife, 3-Chain MCMC, Residual Bootstrap
 ├── output/
-│   ├── figures/                      # Grafik PNG 300 DPI untuk laporan
-│   └── tables/                       # Tabel ringkasan CSV untuk laporan
-├── docs/
-│   └── Laporan_Akhir_STA2561.pdf     # Laporan akhir mini project (tanpa sintaks kode)
+│   ├── figures/                      # Grafik PNG 300 DPI hasil komputasi
+│   └── tables/                       # Tabel ringkasan CSV hasil komputasi
 ├── main.R                            # Skrip utama menjalankan seluruh alur analisis
 └── README.md
 ```
