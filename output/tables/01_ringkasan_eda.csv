@@ -1,0 +1,9 @@
+"smoker","bmi_category","n","mean_charges","median_charges","sd_charges"
+"no","Underweight",16,5485.06,4249.32,3769.94
+"no","Normal",176,7734.65,6669.48,5823.92
+"no","Overweight",311,8226.09,7046.72,5910.7
+"no","Obese",560,8866.16,8100.09,6102.9
+"yes","Underweight",5,18809.82,15006.58,8110.51
+"yes","Normal",50,19942.22,19479.9,4202.48
+"yes","Overweight",75,22491.18,21348.71,5105.87
+"yes","Obese",144,41692.81,40918.31,5829.16
