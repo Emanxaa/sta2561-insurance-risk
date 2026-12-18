@@ -1,0 +1,4 @@
+"Model","Fitur","Test_RMSE_Log","CI95_Low","CI95_High","Test_MAE_Log","Test_R2","Test_MAE_USD","Test_RMSE_USD"
+"Single Decision Tree (6 Fitur)",6,0.434,0.3641,0.4986,0.2712,0.7925,3476.44,5596.72
+"Random Forest Default (6 Fitur)",6,0.4077,0.3364,0.4744,0.246,0.8169,2848.87,5085.21
+"Random Forest Tuned & Pruned (5 Fitur)",5,0.3975,0.326,0.4654,0.2259,0.826,2874.46,5022.74

@@ -1,0 +1,7 @@
+"Fitur_Dilepas","RMSE_OOB_Tanpa_Fitur","Delta_RMSE_LOCO","R2_Tanpa_Fitur"
+"smoker",0.8015,0.4199,0.2237
+"age",0.6357,0.2542,0.5116
+"bmi",0.4063,0.0248,0.8005
+"children",0.4051,0.0235,0.8017
+"region",0.3881,0.0065,0.818
+"sex",0.3804,-0.0012,0.8251
